@@ -19,7 +19,7 @@ function redactSecret(text) {
 
 export async function testGroqConnection(groqConfig = config, fetcher = fetch) {
   if (!groqConfig.groqApiKey) {
-    throw Object.assign(new Error('Groq API key is missing from the parent .env file.'), { status: 400 });
+    throw Object.assign(new Error('Groq API key is missing from the server environment.'), { status: 400 });
   }
   let response;
   try {
@@ -40,7 +40,7 @@ export async function testGroqConnection(groqConfig = config, fetcher = fetch) {
 
 export async function testOllamaConnection(ollamaConfig = config, fetcher = fetch) {
   if (!ollamaConfig.ollamaBaseUrl) {
-    throw Object.assign(new Error('Ollama is not configured. Set OLLAMA_BASE_URL in the parent .env file.'), { status: 400 });
+    throw Object.assign(new Error('Ollama is not configured. Set OLLAMA_BASE_URL in the server environment.'), { status: 400 });
   }
   let response;
   try {
@@ -53,7 +53,7 @@ export async function testOllamaConnection(ollamaConfig = config, fetcher = fetc
 
 export async function generateTestCases(issue, groqConfig = config, fetcher = fetch) {
   if (!groqConfig.groqApiKey) {
-    throw Object.assign(new Error('Groq API key is missing from the parent .env file.'), { status: 400 });
+    throw Object.assign(new Error('Groq API key is missing from the server environment.'), { status: 400 });
   }
   const { template, creatorPrompt } = await readGenerationMaterials();
   const systemPrompt = [

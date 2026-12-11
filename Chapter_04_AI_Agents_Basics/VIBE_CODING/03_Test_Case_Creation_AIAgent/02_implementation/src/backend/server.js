@@ -8,7 +8,7 @@ import { generateTestCases, testGroqConnection, testOllamaConnection } from './g
 
 const app = express();
 const backendDirectory = path.dirname(fileURLToPath(import.meta.url));
-const distributionDirectory = path.join(implementationDirectory, 'dist');
+const distributionDirectory = path.join(implementationDirectory, 'public');
 
 app.use(express.json({ limit: '1mb' }));
 

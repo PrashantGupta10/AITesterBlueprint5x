@@ -6,7 +6,9 @@ const backendDirectory = path.dirname(fileURLToPath(import.meta.url));
 export const implementationDirectory = path.resolve(backendDirectory, '../..');
 const repositoryEnvPath = path.resolve(implementationDirectory, '../../../../.env');
 
-dotenv.config({ path: repositoryEnvPath });
+if (!process.env.VERCEL) {
+  dotenv.config({ path: repositoryEnvPath });
+}
 
 const trimTrailingSlashes = (value = '') => value.trim().replace(/\/+$/, '');
 

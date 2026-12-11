@@ -82,7 +82,7 @@ export function extractIssueFacts(issue, fieldCatalog = []) {
 
 async function jiraRequest(pathname, jiraConfig, fetcher) {
   if (!jiraConfig.jiraBaseUrl || !jiraConfig.jiraEmail || !jiraConfig.jiraToken) {
-    throw Object.assign(new Error('Jira configuration is missing from the parent .env file.'), { status: 400 });
+    throw Object.assign(new Error('Jira configuration is missing from the server environment.'), { status: 400 });
   }
 
   let response;

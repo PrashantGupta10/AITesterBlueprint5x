@@ -17,7 +17,8 @@ export default defineConfig({
     }
   },
   build: {
-    outDir: path.resolve(frontendRoot, '../../dist'),
+    outDir: path.resolve(frontendRoot, '../../public'),
+    publicDir: false,
     emptyOutDir: true
   }
 });
