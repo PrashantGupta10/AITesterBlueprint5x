@@ -1,0 +1,75 @@
+{
+  "planHash": "6ffbbde92e7246b86f304e8dc02345181789bef406d2a7861c6f9a79f3deaf6b",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-11-22T14:56:55.0127112Z",
+  "retryCount": 1,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E test\r\n\u003E node --test test/api-routes.test.js\r\n\r\nTAP version 13\r\n# Subtest: /api/test/jira resolves to the shared JSON API handler\r\nok 1 - /api/test/jira resolves to the shared JSON API handler\r\n  ---\r\n  duration_ms: 18.1379\r\n  type: \u0027test\u0027\r\n  ...\r\n# Subtest: /api/test/groq resolves to the shared JSON API handler\r\nok 2 - /api/test/groq resolves to the shared JSON API handler\r\n  ---\r\n  duration_ms: 4.9381\r\n  type: \u0027test\u0027\r\n  ...\r\n# Subtest: /api/test/ollama resolves to the shared JSON API handler\r\nok 3 - /api/test/ollama resolves to the shared JSON API handler\r\n  ---\r\n  duration_ms: 5.9524\r\n  type: \u0027test\u0027\r\n  ...\r\n# Subtest: /api/test-strategy resolves to the shared JSON API handler\r\nok 4 - /api/test-strategy resolves to the shared JSON API handler\r\n  ---\r\n  duration_ms: 3.8596\r\n  type: \u0027test\u0027\r\n  ...\r\n1..4\r\n# tests 4\r\n# suites 0\r\n# pass 4\r\n# fail 0\r\n# cancelled 0\r\n# skipped 0\r\n# todo 0\r\n# duration_ms 654.0325\r\n",
+        "durationMs": 2838,
+        "testResults": {
+          "testFramework": "unknown",
+          "runnerDetectedFrom": "none",
+          "testsTotal": 0,
+          "testsPassed": 0,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": true
+        }
+      },
+      {
+        "name": "health-endpoint-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n{\u0022ok\u0022:true}",
+        "durationMs": 75
+      }
+    ],
+    "executions": [
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "D:\\AITesterBlueprint5X\\Chapter_04_AI_Agents_Basics\\VIBE_CODING\\02_Test_Stategy_Builder_AIAgent\\02_Implementation",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "health-endpoint-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "start"
+        ],
+        "cwd": "D:\\AITesterBlueprint5X\\Chapter_04_AI_Agents_Basics\\VIBE_CODING\\02_Test_Stategy_Builder_AIAgent\\02_Implementation",
+        "env": {
+          "PORT": "3100"
+        },
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}

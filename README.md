@@ -95,7 +95,7 @@ flowchart LR
 | 05.4 | [n8n Auto Triage on New Jira Issues](Chapter_05_AIAgents_n8n/04_BugTriage_Schedule/) | The same pipeline started by a Jira webhook, so every newly created issue gets an AI triage comment with no one asking | n8n workflow export (JSON) | ✅ |
 | 05.5 | [n8n RCA Agent](Chapter_05_AIAgents_n8n/06_RCA_AIAgent/) | A Jira issue labelled `perform_rca` starts an agent with GitHub-commits and Sentry-event tools, which writes the root cause back to the ticket | n8n workflow export (JSON), skeleton | 🚧 |
 | 06 | [n8n Flaky Test Case Finder](Chapter_06_FlakyTCFinder/) | Upload two build-run reports in an n8n form; the AI lists the tests that passed in one run and failed in the other, and sends the list to Slack | n8n workflow export (JSON) | 🚧 |
-| 07 | [Python Programming](Chapter_07_PythonProgramming/) | Beginner examples and exercises covering Python basics, identifiers, literals, operators, conditions, and `match` | Python source + Markdown | 🚧 |
+| 07 | [Python Programming](Chapter_07_PythonProgramming/) | Beginner examples and exercises covering Python basics, identifiers, literals, operators, conditions, `match`, loops, functions, arguments, return values, and scopes | Python source + Markdown | 🚧 |
 | 08 | [LangFlow](Chapter_08_LangFlow/) | Chapter folder created; learning material is upcoming | — | 🚧 |
 
 ✅ ready to import and run · 🚧 work in progress: some nodes still need settings (each section lists which)
@@ -214,7 +214,10 @@ AITesterBlueprint5x/
 │   ├── ex_04_Literals/
 │   ├── ex_05_Operator/
 │   ├── ex_06_Conditions/
-│   └── ex_07_Match/
+│   ├── ex_07_Match/
+│   ├── ex_08_Loops/
+│   ├── ex_09_Functions/
+│   └── ex_10_Funtions_Scopes/
 ├── Chapter_08_LangFlow/                     # upcoming
 ├── images/ai-tester-blueprint-5x-hero.png   # README hero banner
 ├── learnings/                               # one-page approach notes per solved problem
@@ -227,7 +230,7 @@ AITesterBlueprint5x/
 ## 🚀 Getting started
 
 ```bash
-git clone https://github.com/PramodDutta/AITesterBlueprint5x.git
+git clone https://github.com/PrashantGupta10/AITesterBlueprint5x.git
 cd AITesterBlueprint5x
 
 # Chapter 01: no build step, just open the guide
@@ -1407,7 +1410,7 @@ return [{
 
 ### 07 · Python Programming
 
-[Chapter_07_PythonProgramming/](Chapter_07_PythonProgramming/) contains introductory Python examples and practice exercises, from basic output and identifiers through literals, operators, conditions, and `match` statements. Run an exercise with Python 3.10 or later; the `match` examples require Python 3.10+.
+[Chapter_07_PythonProgramming/](Chapter_07_PythonProgramming/) contains introductory Python examples and practice exercises covering basic output, comments, identifiers, literals, operators, conditions, `match` statements, loops, functions, arguments, return values, and function scopes. Run an exercise with Python 3.10 or later; the `match` examples require Python 3.10+.
 
 ```powershell
 python Chapter_07_PythonProgramming/ex_01_Python_Basics/001_HelloWorld.py
