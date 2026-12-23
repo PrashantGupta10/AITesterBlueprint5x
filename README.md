@@ -95,7 +95,7 @@ flowchart LR
 | 05.4 | [n8n Auto Triage on New Jira Issues](Chapter_05_AIAgents_n8n/04_BugTriage_Schedule/) | The same pipeline started by a Jira webhook, so every newly created issue gets an AI triage comment with no one asking | n8n workflow export (JSON) | ✅ |
 | 05.5 | [n8n RCA Agent](Chapter_05_AIAgents_n8n/06_RCA_AIAgent/) | A Jira issue labelled `perform_rca` starts an agent with GitHub-commits and Sentry-event tools, which writes the root cause back to the ticket | n8n workflow export (JSON), skeleton | 🚧 |
 | 06 | [n8n Flaky Test Case Finder](Chapter_06_FlakyTCFinder/) | Upload two build-run reports in an n8n form; the AI lists the tests that passed in one run and failed in the other, and sends the list to Slack | n8n workflow export (JSON) | 🚧 |
-| 07 | [Python Programming](Chapter_07_PythonProgramming/) | Beginner examples and exercises covering Python basics, identifiers, literals, operators, conditions, `match`, loops, functions, arguments, return values, and scopes | Python source + Markdown | 🚧 |
+| 07 | [Python Programming](Chapter_07_PythonProgramming/) | Beginner-to-intermediate exercises covering Python basics, collections (lists, tuples, sets and dictionaries), decorators, lambda expressions, functions and scopes, plus classes, constructors, instance variables and encapsulation | Python source + Markdown | 🚧 |
 | 08 | [LangFlow](Chapter_08_LangFlow/) | Chapter folder created; learning material is upcoming | — | 🚧 |
 
 ✅ ready to import and run · 🚧 work in progress: some nodes still need settings (each section lists which)
@@ -217,7 +217,17 @@ AITesterBlueprint5x/
 │   ├── ex_07_Match/
 │   ├── ex_08_Loops/
 │   ├── ex_09_Functions/
-│   └── ex_10_Funtions_Scopes/
+│   ├── ex_10_Funtions_Scopes/
+│   ├── ex_11_Decorator_Python/
+│   ├── ex_12_Lambda_Exp/
+│   ├── ex_13_LIST/
+│   ├── ex_14_Tuple/
+│   ├── ex_15_SET/
+│   ├── ex_16_DICT/
+│   ├── ex_17_OOPs_Basic_Class_Object/
+│   ├── ex_18_OOPs_Constructor/
+│   ├── ex_19_Instance_Variables/
+│   └── ex_20_Ecapsulation/
 ├── Chapter_08_LangFlow/                     # upcoming
 ├── images/ai-tester-blueprint-5x-hero.png   # README hero banner
 ├── learnings/                               # one-page approach notes per solved problem
@@ -1410,7 +1420,9 @@ return [{
 
 ### 07 · Python Programming
 
-[Chapter_07_PythonProgramming/](Chapter_07_PythonProgramming/) contains introductory Python examples and practice exercises covering basic output, comments, identifiers, literals, operators, conditions, `match` statements, loops, functions, arguments, return values, and function scopes. Run an exercise with Python 3.10 or later; the `match` examples require Python 3.10+.
+[Chapter_07_PythonProgramming/](Chapter_07_PythonProgramming/) contains introductory and intermediate Python examples covering basic output, comments, identifiers, literals, operators, conditions, `match` statements, loops, functions, decorators, lambda expressions, lists, tuples, sets, dictionaries, classes, constructors, instance variables and encapsulation. Run an exercise with Python 3.10 or later; the `match` examples require Python 3.10+.
+
+The collection exercises include real-world examples for converting tuples and sets, removing duplicate values and working with frozen sets. The object-oriented programming exercises demonstrate public, protected and private attributes and methods, default and parameterized constructors, class variables, instance variables and practical encapsulation patterns.
 
 ```powershell
 python Chapter_07_PythonProgramming/ex_01_Python_Basics/001_HelloWorld.py

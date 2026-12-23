@@ -2,6 +2,7 @@
 my_tuple = ("tta.com", "sdet.live")
 print(my_tuple)
 my_api_list = list(my_tuple)
+print(my_api_list)
 
 # Real case, where we Tuples
 API_URLSs = ("https://sdet.live/python0x", "https://awesomeqa.com", "https://thetestingacademy.com")

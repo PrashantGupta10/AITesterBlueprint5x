@@ -8,6 +8,8 @@ print(list_of_unique_items)
 list1 = [45.2, 33, 33, 45, 21]
 set1 = set(list1)
 print(set1)
+arr_unique=list(set(list_of_unique_items))
+print(arr_unique)
 
 t = ("TheTestingAcademy", "for", "TheTestingAcademy")
 print(t)
